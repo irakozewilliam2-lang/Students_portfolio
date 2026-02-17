@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Students Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: linear-gradient(120deg, #4facfe, #00f2fe);
+            color: #333;
+        }
+
+        header {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background: #444;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: yellow;
+        }
+
+        section {
+            padding: 20px;
+            background: white;
+            margin: 20px;
+            border-radius: 10px;
+            animation: fadeIn 1s ease-in;
+        }
+
+        footer {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+
+        button {
+            background: #4facfe;
+            border: none;
+            padding: 10px 15px;
+            color: white;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background: #00c6ff;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0; transform: translateY(20px);}
+            to {opacity: 1; transform: translateY(0);}
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Students portfolio</h1>
+    <p>Welcome to my learning page</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#subjects">Subjects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I am a L3SOD student. This is my simple school project website.</p>
+</section>
+
+<section id="subjects">
+    <h2>My Subjects</h2>
+    <ul>
+        <li>Website Development</li>
+        <li>Vue Game</li>
+        <li>Version control</li>
+        <li>Graphic design</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <form onsubmit="showMessage(event)">
+        <label>Your Name:</label><br>
+        <input type="text" required><br><br>
+
+        <label>Your Message:</label><br>
+        <textarea required></textarea><br><br>
+
+        <button type="submit">Send</button>
+    </form>
+    <p id="msg"></p>
+</section>
+
+<footer>
+    <p>© 2026 My School Project</p>
+</footer>
+
+<script>
+    function showMessage(event) {
+        event.preventDefault();
+        document.getElementById("msg").textContent = "Message sent successfully!";
+    }
+</script>
+
+</body>
+</html>
